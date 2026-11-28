@@ -1,0 +1,5 @@
+internal_port = 8080
+
+[checks]
+path = "/health"
+interval = "5m"
